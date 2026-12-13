@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>تقفيل الشهر — أكاديمية إقرأ</title>
+
+  <!-- إعدادات PWA والهوية البصرية للشاشة الرئيسية -->
+  <meta name="theme-color" content="#4f060b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="تقفيل الشهر" />
+  <meta name="application-name" content="تقفيل الشهر — أكاديمية إقرأ" />
+
+  <!-- أيقونة الشاشة الرئيسية بالشعار البرتقالي الشفاف داخل الدائرة الزجاجية -->
+  <link id="favicon-link" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='32%25' cy='24%25' r='82%25'%3E%3Cstop offset='0%25' stop-color='%23850c15'/%3E%3Cstop offset='55%25' stop-color='%234f060b'/%3E%3Cstop offset='100%25' stop-color='%23260205'/%3E%3C/radialGradient%3E%3ClinearGradient id='org' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ffb36b'/%3E%3Cstop offset='50%25' stop-color='%23f47923'/%3E%3Cstop offset='100%25' stop-color='%23d45a08'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='256' cy='256' r='246' fill='url(%23bg)' stroke='%23f47923' stroke-width='10'/%3E%3Ccircle cx='256' cy='256' r='228' fill='none' stroke='%23ffffff' stroke-opacity='0.24' stroke-width='2'/%3E%3Cg transform='translate(26, 44)'%3E%3Ctext x='230' y='215' text-anchor='middle' font-family='Georgia, Times New Roman, serif' font-weight='900' font-size='210' fill='url(%23org)' letter-spacing='-6'%3EISI%3C/text%3E%3Ccircle cx='230' cy='248' r='8' fill='%23ffb36b'/%3E%3Cline x1='55' y1='262' x2='405' y2='262' stroke='%23f47923' stroke-width='3' opacity='0.85'/%3E%3Ctext x='230' y='305' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='33' fill='%23ffb36b'%3EIqraa Akademie%3C/text%3E%3Ctext x='230' y='342' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='31' fill='%23ffb36b'%3Ef%C3%BCr deutsche Sprache%3C/text%3E%3Ctext x='230' y='384' text-anchor='middle' font-family='Tahoma, Arial, sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3E%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9 %D8%A5%D9%82%D8%B1%D8%A3 %D9%84%D8%AA%D8%B9%D9%84%D9%85 %D8%A7%D9%84%D9%84%D8%BA%D8%A9 %D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3C/text%3E%3Ctext x='230' y='418' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='22' fill='%23e8be5d' letter-spacing='8'%3ESINCE 2015%3C/text%3E%3C/g%3E%3C/svg%3E" />
+  <link id="apple-touch-icon-link" rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='32%25' cy='24%25' r='82%25'%3E%3Cstop offset='0%25' stop-color='%23850c15'/%3E%3Cstop offset='55%25' stop-color='%234f060b'/%3E%3Cstop offset='100%25' stop-color='%23260205'/%3E%3C/radialGradient%3E%3ClinearGradient id='org' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ffb36b'/%3E%3Cstop offset='50%25' stop-color='%23f47923'/%3E%3Cstop offset='100%25' stop-color='%23d45a08'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' fill='url(%23bg)'/%3E%3Ccircle cx='256' cy='256' r='232' fill='none' stroke='%23f47923' stroke-width='8'/%3E%3Cg transform='translate(26, 44)'%3E%3Ctext x='230' y='215' text-anchor='middle' font-family='Georgia, Times New Roman, serif' font-weight='900' font-size='210' fill='url(%23org)' letter-spacing='-6'%3EISI%3C/text%3E%3Ccircle cx='230' cy='248' r='8' fill='%23ffb36b'/%3E%3Cline x1='55' y1='262' x2='405' y2='262' stroke='%23f47923' stroke-width='3' opacity='0.85'/%3E%3Ctext x='230' y='305' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='33' fill='%23ffb36b'%3EIqraa Akademie%3C/text%3E%3Ctext x='230' y='342' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='31' fill='%23ffb36b'%3Ef%C3%BCr deutsche Sprache%3C/text%3E%3Ctext x='230' y='384' text-anchor='middle' font-family='Tahoma, Arial, sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3E%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9 %D8%A5%D9%82%D8%B1%D8%A3 %D9%84%D8%AA%D8%B9%D9%84%D9%85 %D8%A7%D9%84%D9%84%D8%BA%D8%A9 %D8%A7%D9%84%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9%3C/text%3E%3Ctext x='230' y='418' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='22' fill='%23e8be5d' letter-spacing='8'%3ESINCE 2015%3C/text%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- الخطوط العربية واللاتينية -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* ============================================================
+       1. DESIGN TOKENS — هوية أكاديمية إقرأ + نظام Liquid Glass
+       ============================================================ */
+    :root {
+      --bg-outer: #260205;
+      --maroon-deep: #4f060b;
+      --bg-tint-rgb: 112, 11, 18;
+      --glass-rgb: 58, 5, 9;
+      --accent-rgb: 244, 121, 35;
+      --accent-bright-rgb: 255, 179, 107;
+      --accent-deep-rgb: 194, 82, 12;
+      --gold-accent: #e8be5d;
+
+      --glass-blur: 18px;
+      --glass-opacity: 0.56;
+      --glass-border-alpha: 0.28;
+      --glass-shine: 0.22;
+
+      --text-main: #ffffff;
+      --text-muted: rgba(255, 236, 224, 0.74);
+      --text-tab: rgba(255, 235, 222, 0.72);
+      --pill-height: 64px;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-color: var(--maroon-deep);
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    /* خلفية ماروني غامق بتدرج شعاعي ونقاط إضاءة دقيقة */
+    .liquid-bg {
+      background:
+        radial-gradient(circle at 50% 12%, rgba(var(--accent-rgb), 0.24) 0%, rgba(var(--bg-tint-rgb), 0.65) 38%, var(--maroon-deep) 74%, var(--bg-outer) 100%),
+        var(--maroon-deep);
+      position: relative;
+    }
+
+    .liquid-bg::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(var(--accent-rgb), 0.13) 1px, transparent 1px);
+      background-size: 22px 22px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ============================================================
+       2. LIQUID GLASS CARDS
+       ============================================================ */
+    .glass-card {
+      position: relative;
+      background: linear-gradient(
+        180deg,
+        rgba(var(--bg-tint-rgb), calc(var(--glass-opacity) * 0.72)) 0%,
+        rgba(var(--glass-rgb), calc(var(--glass-opacity) + 0.14)) 100%
+      );
+      border: 1.25px solid rgba(var(--accent-rgb), calc(var(--glass-border-alpha) + 0.14));
+      backdrop-filter: blur(var(--glass-blur)) saturate(135%);
+      -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(135%);
+      box-shadow:
+        0 16px 38px rgba(14, 1, 2, 0.54),
+        inset 0 1.25px 0 rgba(255, 255, 255, calc(var(--glass-shine) + 0.1));
+      border-radius: 26px;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.28s ease,
+                  box-shadow 0.28s ease;
+    }
+
+    .glass-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12%;
+      right: 12%;
+      height: 1px;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 179, 107, 0.85),
+        rgba(255, 255, 255, 0.65),
+        transparent
+      );
+      pointer-events: none;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(var(--accent-bright-rgb), 0.65);
+      box-shadow:
+        0 20px 44px rgba(14, 1, 2, 0.65),
+        0 0 26px rgba(var(--accent-rgb), 0.22),
+        inset 0 1.25px 0 rgba(255, 255, 255, 0.4);
+    }
+
+    .glass-card-gold {
+      background: linear-gradient(
+        165deg,
+        rgba(244, 121, 35, 0.22) 0%,
+        rgba(79, 6, 11, 0.72) 52%,
+        rgba(38, 2, 5, 0.88) 100%
+      );
+      border: 1.5px solid rgba(232, 190, 93, 0.58);
+      box-shadow:
+        0 22px 48px rgba(12, 1, 2, 0.72),
+        0 0 32px rgba(244, 121, 35, 0.28),
+        inset 0 1.25px 0 rgba(255, 255, 255, 0.42);
+    }
+
+    /* ============================================================
+       3. الدائرة الزجاجية للشعار البرتقالي الشفاف (Logo Glass Orb)
+       ============================================================ */
+    .logo-glass-orb {
+      position: relative;
+      width: 146px;
+      height: 146px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      background: radial-gradient(
+        circle at 32% 24%,
+        rgba(255, 255, 255, 0.24) 0%,
+        rgba(244, 121, 35, 0.14) 36%,
+        rgba(79, 6, 11, 0.45) 75%,
+        rgba(32, 2, 4, 0.72) 100%
+      );
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border: 1.75px solid rgba(244, 121, 35, 0.72);
+      box-shadow:
+        0 16px 36px rgba(12, 1, 2, 0.65),
+        0 0 28px rgba(244, 121, 35, 0.36),
+        inset 0 2px 6px rgba(255, 255, 255, 0.45),
+        inset 0 -8px 18px rgba(244, 121, 35, 0.22);
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.35s ease;
+    }
+
+    .logo-glass-orb::after {
+      content: "";
+      position: absolute;
+      top: 7px;
+      left: 22%;
+      right: 22%;
+      height: 22px;
+      border-radius: 50%;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.42), transparent);
+      pointer-events: none;
+    }
+
+    .logo-glass-orb:hover {
+      transform: translateY(-2px) scale(1.03);
+      box-shadow:
+        0 20px 42px rgba(12, 1, 2, 0.72),
+        0 0 38px rgba(244, 121, 35, 0.55),
+        inset 0 2px 8px rgba(255, 255, 255, 0.55);
+    }
+
+    @media (min-width: 640px) {
+      .logo-glass-orb {
+        width: 158px;
+        height: 158px;
+      }
+    }
+
+    /* ============================================================
+       4. كبسولات التحكم وحقول الإدخال (Pills & Inputs)
+       ============================================================ */
+    .glass-pill {
+      border-radius: 9999px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.14) 0%,
+        rgba(255, 255, 255, 0.04) 100%
+      );
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1.25px solid rgba(var(--accent-rgb), 0.48);
+      box-shadow:
+        0 6px 18px rgba(20, 1, 3, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      color: #ffffff;
+      transition: all 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .glass-pill:hover {
+      background: linear-gradient(
+        180deg,
+        rgba(var(--accent-rgb), 0.32) 0%,
+        rgba(var(--accent-rgb), 0.14) 100%
+      );
+      border-color: rgb(var(--accent-bright-rgb));
+      transform: translateY(-1.5px);
+      box-shadow:
+        0 10px 24px rgba(var(--accent-rgb), 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45);
+    }
+
+    .glass-pill:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .glass-pill-primary {
+      border-radius: 9999px;
+      background: linear-gradient(
+        160deg,
+        rgba(var(--accent-bright-rgb), 0.96) 0%,
+        rgba(var(--accent-rgb), 0.92) 52%,
+        rgba(var(--accent-deep-rgb), 0.98) 100%
+      );
+      border: 1.25px solid rgba(255, 255, 255, 0.58);
+      box-shadow:
+        0 10px 24px -4px rgba(var(--accent-rgb), 0.55),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.6);
+      color: #ffffff;
+      font-weight: 800;
+      text-shadow: 0 1px 2px rgba(45, 5, 0, 0.35);
+      transition: all 0.24s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .glass-pill-primary:hover {
+      filter: brightness(1.07);
+      transform: translateY(-1.5px);
+      box-shadow:
+        0 14px 30px -4px rgba(var(--accent-rgb), 0.72),
+        inset 0 1.5px 0 rgba(255, 255, 255, 0.7);
+    }
+
+    .glass-pill-primary:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .glass-input {
+      background: rgba(28, 2, 4, 0.58);
+      border: 1.2px solid rgba(var(--accent-rgb), 0.36);
+      border-radius: 16px;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+      box-shadow:
+        inset 0 2px 6px rgba(12, 0, 2, 0.5),
+        0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: all 0.22s ease;
+    }
+
+    .glass-input::placeholder {
+      color: rgba(255, 255, 255, 0.32);
+    }
+
+    .glass-input:focus {
+      outline: none;
+      background: rgba(45, 3, 6, 0.82);
+      border-color: rgb(var(--accent-bright-rgb));
+      box-shadow:
+        0 0 0 3px rgba(var(--accent-rgb), 0.28),
+        inset 0 2px 6px rgba(12, 0, 2, 0.5);
+    }
+
+    select.glass-pill {
+      appearance: none;
+      -webkit-appearance: none;
+      padding-left: 2.3rem;
+      padding-right: 1.15rem;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23ffb36b' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: left 0.85rem center;
+      background-size: 16px;
+      cursor: pointer;
+    }
+
+    select.glass-pill option {
+      background-color: #4f060b;
+      color: #ffffff;
+    }
+
+    /* ============================================================
+       5. 6 · FLOATING BUTTON MENU (الشريط السفلي العائم)
+       ============================================================ */
+    .floating-dock-container {
+      position: fixed;
+      bottom: 14px;
+      left: 0;
+      right: 0;
+      z-index: 85;
+      display: flex;
+      justify-content: center;
+      padding: 0 12px;
+      pointer-events: none;
+    }
+
+    .glass-nav.menu-6 {
+      pointer-events: auto;
+      position: relative;
+      width: 100%;
+      max-width: 460px;
+      height: var(--pill-height);
+      border-radius: 999px;
+      background: linear-gradient(
+        180deg,
+        rgba(var(--bg-tint-rgb), 0.8) 0%,
+        rgba(var(--glass-rgb), 0.94) 100%
+      );
+      border: 1.35px solid rgba(var(--accent-rgb), 0.48);
+      backdrop-filter: blur(22px) saturate(145%);
+      -webkit-backdrop-filter: blur(22px) saturate(145%);
+      box-shadow:
+        0 18px 40px rgba(8, 0, 1, 0.68),
+        0 0 24px rgba(var(--accent-rgb), 0.22),
+        inset 0 1.25px 0 rgba(255, 255, 255, 0.34);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      align-items: center;
+      padding: 0 6px;
+      user-select: none;
+    }
+
+    .menu-6 .fab-circle {
+      position: absolute;
+      top: -17px;
+      left: 0;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      z-index: 5;
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(
+        160deg,
+        rgba(var(--accent-bright-rgb), 0.96),
+        rgba(var(--accent-rgb), 0.9) 52%,
+        rgba(var(--accent-deep-rgb), 0.98)
+      );
+      border: 1.6px solid rgba(255, 255, 255, 0.72);
+      box-shadow:
+        0 0 22px rgba(var(--accent-rgb), 0.68),
+        0 8px 18px rgba(12, 0, 2, 0.55);
+      transition: transform 0.4s cubic-bezier(0.34, 1.45, 0.55, 1);
+    }
+
+    .menu-6 .fab-circle svg {
+      width: 20px;
+      height: 20px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .menu-6 .nav-item {
+      position: relative;
+      z-index: 3;
+      height: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: var(--text-tab);
+      font-family: inherit;
+      transition: color 0.28s ease;
+      outline: none;
+    }
+
+    .menu-6 .nav-item svg {
+      width: 19px;
+      height: 19px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform 0.32s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.22s ease;
+    }
+
+    .menu-6 .nav-item span {
+      font-size: 0.68rem;
+      font-weight: 700;
+      transition: color 0.28s ease, transform 0.28s ease;
+    }
+
+    .menu-6 .nav-item.active {
+      color: #ffffff;
+    }
+
+    .menu-6 .nav-item.active svg {
+      opacity: 0;
+      transform: scale(0.45);
+    }
+
+    .menu-6 .nav-item.active span {
+      transform: translateY(5px);
+      color: rgb(var(--accent-bright-rgb));
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ============================================================
+       6. تنسيقات ورقة الطباعة A4 بالطول (PORTRAIT)
+       ============================================================ */
+    .pr-card {
+      border: 1.25px solid #4f060b;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #ffffff !important;
+    }
+
+    .pr-card-head {
+      background-color: #4f060b !important;
+      color: #ffffff !important;
+      font-weight: 800;
+      font-size: 11.5px;
+      padding: 4.5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .pr-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 10px;
+      border-bottom: 0.75px solid #e6d7d8;
+      font-size: 11.5px;
+      color: #1a1a1a;
+    }
+
+    .pr-row:last-child {
+      border-bottom: none;
+    }
+
+    .pr-total-row {
+      background-color: #fdf4ee !important;
+      border-top: 1.35px solid #f47923;
+      font-weight: 900;
+      color: #4f060b !important;
+      padding: 5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    /* نافذة معاينة الطباعة التفاعلية (تضمن عمل الطباعة في كل المتصفحات وداخل المعاينة) */
+    #print-preview-modal {
+      background: rgba(18, 2, 4, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .a4-paper-frame {
+      width: 100%;
+      max-width: 210mm;
+      min-height: 297mm;
+      background: #ffffff;
+      color: #1a1a1a;
+      padding: 10mm 11mm;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 8mm 10mm;
+      }
+
+      html, body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #111111 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      /* إخفاء كافة عناصر الواجهة التفاعلية والأزرار أثناء الطباعة */
+      #app-screen,
+      .floating-dock-container,
+      #confirm-modal,
+      #toast-box,
+      #preview-toolbar,
+      .liquid-bg::before {
+        display: none !important;
+      }
+
+      /* إظهار ورقة A4 بالطول مباشرة بحجم الصفحة الكاملة */
+      #print-preview-modal {
+        position: static !important;
+        display: block !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        inset: auto !important;
+        overflow: visible !important;
+      }
+
+      #print-preview-scroll {
+        padding: 0 !important;
+        margin: 0 !important;
+        overflow: visible !important;
+      }
+
+      .a4-paper-frame {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 277mm !important;
+        max-height: 279mm !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
+    }
+  </style>
+</head>
+<body class="liquid-bg selection:bg-[#f47923] selection:text-white">
+
+  <!-- ============================================================
+       الواجهة التفاعلية الرئيسية (Liquid Glass UI)
+       ============================================================ -->
+  <div id="app-screen" class="relative z-10 min-h-screen flex flex-col justify-between pb-28">
+
+    <!-- الهيدر العلوي وشعار الأكاديمية البرتقالي الشفاف داخل الدائرة الزجاجية -->
+    <header id="sec-header" class="w-full max-w-7xl mx-auto px-4 sm:px-6 pt-5 sm:pt-7">
+      <div class="glass-card px-5 py-5 sm:px-8 sm:py-6 flex flex-col lg:flex-row items-center justify-between gap-5">
+
+        <!-- الشعار البرتقالي بدون خلفية داخل دائرة زجاجية + اسم الأكاديمية -->
+        <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-5 text-center sm:text-right">
+          <!-- الدائرة الزجاجية للشعار -->
+          <div class="logo-glass-orb shrink-0" title="أكاديمية إقرأ لتعلم اللغة الألمانية — ISI">
+            <svg viewBox="0 0 340 245" class="w-full h-full overflow-visible drop-shadow-[0_3px_10px_rgba(244,121,35,0.45)]" aria-label="الشعار الرسمي لأكاديمية إقرأ لتعلم اللغة الألمانية ISI">
+              <defs>
+                <!-- تدرج برتقالي ذهبي مضيء للشعار -->
+                <linearGradient id="isiOrangeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#ffb36b" />
+                  <stop offset="48%" stop-color="#f47923" />
+                  <stop offset="100%" stop-color="#d95b09" />
+                </linearGradient>
+                <!-- قناع شفاف لقطع تداخل حرف S مع حرفي I بدون أي خلفية -->
+                <mask id="isiTransparentMask">
+                  <rect x="0" y="0" width="340" height="245" fill="white" />
+                  <text x="170" y="108" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="900" font-size="118" fill="black" stroke="black" stroke-width="11" stroke-linejoin="round">S</text>
+                </mask>
+              </defs>
+
+              <!-- حروف ISI بتصميم Serif البرتقالي المتداخل على خلفية شفافة 100% -->
+              <g font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="900" text-anchor="middle">
+                <g mask="url(#isiTransparentMask)" font-size="112" fill="url(#isiOrangeGrad)">
+                  <text x="82" y="106">I</text>
+                  <text x="258" y="106">I</text>
+                </g>
+                <text x="170" y="108" font-size="118" fill="url(#isiOrangeGrad)">S</text>
+              </g>
+
+              <!-- النقطة والخط الفاصل البرتقالي المضيء -->
+              <circle cx="170" cy="123" r="4.5" fill="#ffb36b" />
+              <line x1="26" y1="131" x2="314" y2="131" stroke="#f47923" stroke-width="1.4" stroke-opacity="0.85" />
+
+              <!-- النصوص الرسمية أسفل الشعار باللون البرتقالي والأبيض -->
+              <text x="170" y="153" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="18.5" fill="#ffb36b">
+                Iqraa Akademie
+              </text>
+              <text x="170" y="174" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="17.5" fill="#ffb36b">
+                für deutsche Sprache
+              </text>
+              <text x="170" y="198" text-anchor="middle" font-family="'Cairo', sans-serif" font-weight="800" font-size="16.5" fill="#ffffff">
+                أكاديمية إقرأ لتعلم اللغة الألمانية
+              </text>
+
+              <!-- خط سفلي و SINCE 2015 -->
+              <line x1="28" y1="212" x2="105" y2="212" stroke="#f47923" stroke-width="1.1" stroke-opacity="0.7" />
+              <text x="170" y="216" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="12" fill="#e8be5d" letter-spacing="4.5">
+                SINCE 2015
+              </text>
+              <line x1="235" y1="212" x2="312" y2="212" stroke="#f47923" stroke-width="1.1" stroke-opacity="0.7" />
+            </svg>
+          </div>
+
+          <div>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#f47923]/20 border border-[#f47923]/45 text-[#ffb36b] text-xs font-extrabold mb-1.5">
+              <span>نظام التقفيل المالي</span>
+              <span>•</span>
+              <span>ISI</span>
+            </div>
+            <h1 class="text-xl sm:text-2xl lg:text-[27px] font-black tracking-tight text-white leading-snug">
+              أكاديمية إقرأ لتعلم اللغة الألمانية
+            </h1>
+            <p class="text-sm sm:text-base font-bold text-[#ffb36b] mt-0.5">
+              تقفيل الشهر — الحسابات والأرباح وتوزيع الشركاء
+            </p>
+          </div>
+        </div>
+
+        <!-- شريط اختيار الشهر والسنة والأزرار الكبسولة -->
+        <div class="flex flex-col items-center lg:items-end gap-2.5 w-full lg:w-auto">
+          <div class="flex flex-wrap items-center justify-center lg:justify-end gap-2 w-full">
+            <!-- اختيار الشهر -->
+            <select id="month-select" aria-label="اختر الشهر" class="glass-pill py-2.5 text-sm sm:text-base font-bold min-w-[122px]">
+              <option value="يناير">يناير</option>
+              <option value="فبراير">فبراير</option>
+              <option value="مارس">مارس</option>
+              <option value="أبريل">أبريل</option>
+              <option value="مايو">مايو</option>
+              <option value="يونيو">يونيو</option>
+              <option value="يوليو">يوليو</option>
+              <option value="أغسطس">أغسطس</option>
+              <option value="سبتمبر">سبتمبر</option>
+              <option value="أكتوبر">أكتوبر</option>
+              <option value="نوفمبر">نوفمبر</option>
+              <option value="ديسمبر">ديسمبر</option>
+            </select>
+
+            <!-- اختيار السنة -->
+            <select id="year-select" aria-label="اختر السنة" class="glass-pill py-2.5 text-sm sm:text-base font-bold min-w-[102px] tabular-nums"></select>
+
+            <!-- زر حفظ الشهر -->
+            <button type="button" id="btn-save-month" class="glass-pill-primary px-5 py-2.5 text-sm sm:text-base flex items-center gap-2 cursor-pointer">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+              <span>حفظ الشهر</span>
+            </button>
+
+            <!-- زر شهر جديد -->
+            <button type="button" id="btn-new-month" class="glass-pill px-4 py-2.5 text-sm sm:text-base font-bold flex items-center gap-1.5 cursor-pointer">
+              <svg class="w-4 h-4 text-[#ffb36b]" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+              <span>شهر جديد</span>
+            </button>
+
+            <!-- زر الطباعة -->
+            <button type="button" id="btn-print" class="glass-pill px-4 py-2.5 text-sm sm:text-base font-bold flex items-center gap-1.5 cursor-pointer border-[#ffb36b]/65">
+              <svg class="w-4 h-4 text-[#f47923]" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2m-12 0h12v4H6v-4z" />
+              </svg>
+              <span>طباعة التقرير</span>
+            </button>
+          </div>
+
+          <!-- ملاحظة الحفظ المحلي على نفس الجهاز -->
+          <div class="flex items-center gap-1.5 text-xs text-white/85 bg-black/30 px-3.5 py-1 rounded-full border border-white/10">
+            <span class="w-2 h-2 rounded-full bg-[#f47923] animate-pulse"></span>
+            <span>الشهور المحفوظة بتفضل على الجهاز ده في نفس المتصفح.</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- المحتوى الرئيسي: البنود الخمسة + تركيبة الحساب والأرباح -->
+    <main class="w-full max-w-7xl mx-auto px-4 sm:px-6 mt-6 space-y-6">
+
+      <!-- شبكة الأقسام الخمسة -->
+      <div id="sec-entries" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 scroll-mt-6">
+
+        <!-- 1) المحصّل -->
+        <section class="glass-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-full bg-[#f47923]/25 border border-[#f47923] flex items-center justify-center font-black text-sm text-[#ffb36b]">1</span>
+                <h2 class="text-lg font-extrabold text-white">المحصّل</h2>
+              </div>
+              <span class="text-xs font-semibold text-[#ffb36b] bg-[#f47923]/15 px-2.5 py-1 rounded-full border border-[#f47923]/35">إيرادات</span>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-col-drawer" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">درج</label>
+                <input id="inp-col-drawer" data-group="collections" data-key="drawer" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-col-insta" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">Insta</label>
+                <input id="inp-col-insta" data-group="collections" data-key="insta" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-col-vc" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">V.C</label>
+                <input id="inp-col-vc" data-group="collections" data-key="vc" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-col-external" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">خوارج</label>
+                <input id="inp-col-external" data-group="collections" data-key="external" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3.5 border-t border-[#f47923]/40 flex items-center justify-between bg-[#f47923]/15 px-4 py-2.5 rounded-2xl">
+            <span class="text-sm font-extrabold text-[#ffb36b]">إجمالي المحصّل</span>
+            <span id="total-collections" class="text-lg sm:text-xl font-black text-white tabular-nums">0</span>
+          </div>
+        </section>
+
+        <!-- 2) حساب د/ محمد — من واقع البرنامج -->
+        <section class="glass-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-full bg-[#f47923]/25 border border-[#f47923] flex items-center justify-center font-black text-sm text-[#ffb36b]">2</span>
+                <div>
+                  <h2 class="text-base sm:text-lg font-extrabold text-white leading-tight">حساب د/ محمد</h2>
+                  <p class="text-xs text-[#ffb36b] font-semibold">من واقع البرنامج</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mohamed-translation" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">ترجمة</label>
+                <input id="inp-mohamed-translation" data-group="mohamed" data-key="translation" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mohamed-instant" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">فوري</label>
+                <input id="inp-mohamed-instant" data-group="mohamed" data-key="instant" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mohamed-over2000" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">فوق الـ 2000</label>
+                <input id="inp-mohamed-over2000" data-group="mohamed" data-key="over2000" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mohamed-certified" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">طبق أصل</label>
+                <input id="inp-mohamed-certified" data-group="mohamed" data-key="certified" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3.5 border-t border-[#f47923]/40 flex items-center justify-between bg-black/30 px-4 py-2.5 rounded-2xl">
+            <span class="text-sm font-extrabold text-white/90">إجمالي حساب د/ محمد</span>
+            <span id="total-mohamed" class="text-lg sm:text-xl font-black text-[#f47923] tabular-nums">0</span>
+          </div>
+        </section>
+
+        <!-- 3) حساب د/ محمود — من واقع البرنامج -->
+        <section class="glass-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-full bg-[#f47923]/25 border border-[#f47923] flex items-center justify-center font-black text-sm text-[#ffb36b]">3</span>
+                <div>
+                  <h2 class="text-base sm:text-lg font-extrabold text-white leading-tight">حساب د/ محمود</h2>
+                  <p class="text-xs text-[#ffb36b] font-semibold">من واقع البرنامج</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mahmoud-translation" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">ترجمة</label>
+                <input id="inp-mahmoud-translation" data-group="mahmoud" data-key="translation" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mahmoud-stamp" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">ختم</label>
+                <input id="inp-mahmoud-stamp" data-group="mahmoud" data-key="stamp" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-mahmoud-instant" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">فوري</label>
+                <input id="inp-mahmoud-instant" data-group="mahmoud" data-key="instant" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3.5 border-t border-[#f47923]/40 flex items-center justify-between bg-black/30 px-4 py-2.5 rounded-2xl">
+            <span class="text-sm font-extrabold text-white/90">إجمالي حساب د/ محمود</span>
+            <span id="total-mahmoud" class="text-lg sm:text-xl font-black text-[#f47923] tabular-nums">0</span>
+          </div>
+        </section>
+
+        <!-- 4) الموظفين -->
+        <section class="glass-card p-5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-full bg-[#f47923]/25 border border-[#f47923] flex items-center justify-center font-black text-sm text-[#ffb36b]">4</span>
+                <h2 class="text-lg font-extrabold text-white">الموظفين</h2>
+              </div>
+              <span class="text-xs font-semibold text-white/75 bg-white/10 px-2.5 py-1 rounded-full">رواتب</span>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-staff-eman" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">إيمان</label>
+                <input id="inp-staff-eman" data-group="staff" data-key="eman" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-staff-yomna" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">يمنى</label>
+                <input id="inp-staff-yomna" data-group="staff" data-key="yomna" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-staff-menna" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">منة</label>
+                <input id="inp-staff-menna" data-group="staff" data-key="menna" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3.5 border-t border-[#f47923]/40 flex items-center justify-between bg-black/30 px-4 py-2.5 rounded-2xl">
+            <span class="text-sm font-extrabold text-white/90">إجمالي الموظفين</span>
+            <span id="total-staff" class="text-lg sm:text-xl font-black text-[#f47923] tabular-nums">0</span>
+          </div>
+        </section>
+
+        <!-- 5) المصاريف -->
+        <section class="glass-card p-5 flex flex-col justify-between md:col-span-2 xl:col-span-2">
+          <div>
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <span class="w-8 h-8 rounded-full bg-[#f47923]/25 border border-[#f47923] flex items-center justify-center font-black text-sm text-[#ffb36b]">5</span>
+                <h2 class="text-lg font-extrabold text-white">المصاريف</h2>
+              </div>
+              <span class="text-xs font-semibold text-white/75 bg-white/10 px-2.5 py-1 rounded-full">8 بنود</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-vcFee" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">عمولة V.C</label>
+                <input id="inp-exp-vcFee" data-group="expenses" data-key="vcFee" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-muslim" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">مسلم</label>
+                <input id="inp-exp-muslim" data-group="expenses" data-key="muslim" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-nermeen" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">نرمين</label>
+                <input id="inp-exp-nermeen" data-group="expenses" data-key="nermeen" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-tamer" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">د/ تامر</label>
+                <input id="inp-exp-tamer" data-group="expenses" data-key="tamer" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-ads" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">دعاية</label>
+                <input id="inp-exp-ads" data-group="expenses" data-key="ads" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-courses" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">كورسات</label>
+                <input id="inp-exp-courses" data-group="expenses" data-key="courses" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-over8" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">فوق 8</label>
+                <input id="inp-exp-over8" data-group="expenses" data-key="over8" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+              <div class="flex items-center justify-between gap-3">
+                <label for="inp-exp-other" class="text-sm sm:text-base font-semibold text-white/90 shrink-0">أخرى</label>
+                <input id="inp-exp-other" data-group="expenses" data-key="other" type="text" inputmode="decimal" placeholder="0" class="glass-input w-40 sm:w-44 px-3.5 py-2 text-left text-base font-bold" />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5 pt-3.5 border-t border-[#f47923]/40 flex items-center justify-between bg-black/30 px-4 py-2.5 rounded-2xl">
+            <span class="text-sm font-extrabold text-white/90">إجمالي المصاريف</span>
+            <span id="total-expenses" class="text-lg sm:text-xl font-black text-[#f47923] tabular-nums">0</span>
+          </div>
+        </section>
+      </div>
+
+      <!-- 6) تركيبة الحساب + المكسب + حساب كل شريك -->
+      <section id="sec-summary" class="glass-card glass-card-gold p-5 sm:p-7 scroll-mt-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 mb-5 border-b border-[#e8be5d]/30">
+          <div class="flex items-center gap-3">
+            <span class="w-9 h-9 rounded-full bg-gradient-to-br from-[#ffb36b] to-[#f47923] text-[#4f060b] flex items-center justify-center font-black text-base shadow-md">6</span>
+            <div>
+              <h2 class="text-xl sm:text-2xl font-black text-white">تركيبة الحساب والمكسب وتوزيع الشركاء</h2>
+              <p class="text-xs sm:text-sm text-[#ffb36b]">تحديث لحظي تلقائي مع كل رقم بيتكتب</p>
+            </div>
+          </div>
+
+          <button type="button" id="btn-equal-partners" class="glass-pill px-4 py-2 text-xs sm:text-sm font-bold text-[#ffb36b] border-[#ffb36b]/55 self-start sm:self-auto cursor-pointer">
+            توزيع النسب بالتساوي
+          </button>
+        </div>
+
+        <!-- المعادلات الأساسية -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+          <div class="rounded-2xl bg-black/35 border border-white/15 p-4 flex flex-col justify-between">
+            <span class="text-xs sm:text-sm font-bold text-white/75">إجمالي المحصّل</span>
+            <div id="summary-collections" class="text-2xl sm:text-3xl font-black text-white mt-2 tabular-nums">0</div>
+            <span class="text-[11px] text-white/55 mt-1">درج + Insta + V.C + خوارج</span>
+          </div>
+
+          <div class="rounded-2xl bg-black/35 border border-[#f47923]/45 p-4 flex flex-col justify-between">
+            <span class="text-xs sm:text-sm font-bold text-[#ffb36b]">تركيبة الحساب</span>
+            <div id="summary-composition" class="text-2xl sm:text-3xl font-black text-white mt-2 tabular-nums">0</div>
+            <span class="text-[11px] text-white/65 mt-1">حساب د/ محمد + د/ محمود + الموظفين + المصاريف</span>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-[#f47923]/35 to-[#380307]/85 border-2 border-[#ffb36b] p-4 flex flex-col justify-between shadow-lg shadow-black/40">
+            <div class="flex items-center justify-between">
+              <span class="text-sm sm:text-base font-black text-[#ffb36b]">المكسب</span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-[#f47923]/30 text-[#ffb36b]">صافي الشهر</span>
+            </div>
+            <div id="summary-profit" class="text-3xl sm:text-4xl font-black text-[#e8be5d] mt-2 tabular-nums">0</div>
+            <span class="text-[11px] text-white/80 mt-1">إجمالي المحصّل − تركيبة الحساب</span>
+          </div>
+        </div>
+
+        <!-- تنبيه لو مجموع نسب الشركاء مش 100% -->
+        <div id="pct-warning" class="hidden mb-5 rounded-2xl bg-[#f47923]/25 border-2 border-[#f47923] px-4 py-3 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5">
+            <svg class="w-6 h-6 text-[#ffb36b] shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z" />
+            </svg>
+            <span id="pct-warning-text" class="text-sm sm:text-base font-extrabold text-white">
+              تنبيه: مجموع نسب الشركاء مش 100%
+            </span>
+          </div>
+          <span id="pct-sum-badge" class="px-3 py-1 rounded-full bg-[#4f060b] border border-[#ffb36b] text-xs sm:text-sm font-black text-[#ffb36b] tabular-nums shrink-0"></span>
+        </div>
+
+        <!-- حساب كل شريك -->
+        <div>
+          <h3 class="text-base sm:text-lg font-extrabold text-white mb-3 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-[#f47923]"></span>
+            <span>حساب كل شريك</span>
+          </h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div class="rounded-2xl bg-black/35 border border-white/15 hover:border-[#f47923]/65 transition p-4 flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-base sm:text-lg font-extrabold text-white">د/ محمد</span>
+                <div class="flex items-center gap-1.5 bg-black/45 border border-[#f47923]/45 rounded-full px-3 py-1">
+                  <input id="pct-mohamed" data-partner="mohamed" type="number" step="0.01" min="0" max="100" aria-label="نسبة د/ محمد" class="w-16 bg-transparent text-center font-black text-[#ffb36b] text-sm sm:text-base focus:outline-none tabular-nums" />
+                  <span class="text-xs font-bold text-white/75">%</span>
+                </div>
+              </div>
+              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between">
+                <span class="text-xs text-white/70 font-semibold">نصيبه من المكسب</span>
+                <span id="share-mohamed" class="text-xl sm:text-2xl font-black text-white tabular-nums">0</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-black/35 border border-white/15 hover:border-[#f47923]/65 transition p-4 flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-base sm:text-lg font-extrabold text-white">د/ محمود</span>
+                <div class="flex items-center gap-1.5 bg-black/45 border border-[#f47923]/45 rounded-full px-3 py-1">
+                  <input id="pct-mahmoud" data-partner="mahmoud" type="number" step="0.01" min="0" max="100" aria-label="نسبة د/ محمود" class="w-16 bg-transparent text-center font-black text-[#ffb36b] text-sm sm:text-base focus:outline-none tabular-nums" />
+                  <span class="text-xs font-bold text-white/75">%</span>
+                </div>
+              </div>
+              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between">
+                <span class="text-xs text-white/70 font-semibold">نصيبه من المكسب</span>
+                <span id="share-mahmoud" class="text-xl sm:text-2xl font-black text-white tabular-nums">0</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-black/35 border border-white/15 hover:border-[#f47923]/65 transition p-4 flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-base sm:text-lg font-extrabold text-white">هيرا أحمد الجعبري</span>
+                <div class="flex items-center gap-1.5 bg-black/45 border border-[#f47923]/45 rounded-full px-3 py-1">
+                  <input id="pct-hera" data-partner="hera" type="number" step="0.01" min="0" max="100" aria-label="نسبة هيرا أحمد الجعبري" class="w-16 bg-transparent text-center font-black text-[#ffb36b] text-sm sm:text-base focus:outline-none tabular-nums" />
+                  <span class="text-xs font-bold text-white/75">%</span>
+                </div>
+              </div>
+              <div class="pt-2.5 border-t border-white/10 flex items-center justify-between">
+                <span class="text-xs text-white/70 font-semibold">نصيبها من المكسب</span>
+                <span id="share-hera" class="text-xl sm:text-2xl font-black text-white tabular-nums">0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم الأرشيف + تعليمات إضافة التطبيق للشاشة الرئيسية -->
+      <div id="sec-archive" class="grid grid-cols-1 lg:grid-cols-12 gap-5 scroll-mt-6">
+
+        <!-- أرشيف الشهور المحفوظة -->
+        <section class="glass-card p-5 sm:p-6 lg:col-span-7 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 mb-4 border-b border-white/15">
+              <div class="flex items-center gap-2.5">
+                <svg class="w-5 h-5 text-[#f47923]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4" />
+                </svg>
+                <h2 class="text-lg sm:text-xl font-extrabold text-white">أرشيف الشهور المحفوظة</h2>
+              </div>
+              <span id="archive-count" class="text-xs font-bold px-3 py-1 rounded-full bg-[#f47923]/20 border border-[#f47923]/40 text-[#ffb36b] tabular-nums">0 شهر</span>
+            </div>
+
+            <div id="archive-list" class="space-y-3 max-h-[360px] overflow-y-auto pl-1"></div>
+          </div>
+
+          <p class="mt-4 pt-3 border-t border-white/10 text-xs text-white/70">
+            * الشهور المحفوظة بتفضل محفوظة على الجهاز ده في نفس المتصفح وتقدر ترجع لها وتعدّلها أو تطبعها في أي وقت.
+          </p>
+        </section>
+
+        <!-- تعليمات إضافة التطبيق للشاشة الرئيسية -->
+        <section id="sec-install" class="glass-card p-5 sm:p-6 lg:col-span-5 flex flex-col justify-between scroll-mt-6">
+          <div>
+            <div class="flex items-center gap-2.5 pb-3 mb-4 border-b border-white/15">
+              <svg class="w-5 h-5 text-[#ffb36b]" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+              </svg>
+              <h2 class="text-lg sm:text-xl font-extrabold text-white">إضافة التطبيق للشاشة الرئيسية</h2>
+            </div>
+
+            <div class="space-y-3 text-sm leading-relaxed">
+              <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+                <div class="font-extrabold text-[#ffb36b] mb-1">آيفون (iPhone):</div>
+                <p class="text-white/90">
+                  افتح الصفحة في Safari ← زر المشاركة ← «إضافة إلى الشاشة الرئيسية» ← «إضافة».
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+                <div class="font-extrabold text-[#f47923] mb-1">أندرويد (Android):</div>
+                <p class="text-white/90">
+                  افتح الصفحة في Chrome ← القائمة ⋮ ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».
+                </p>
+              </div>
+
+              <div class="rounded-2xl bg-black/30 border border-white/10 p-3.5">
+                <div class="font-extrabold text-[#ffb36b] mb-1">لاب / كمبيوتر:</div>
+                <p class="text-white/90">
+                  افتح الصفحة في Chrome أو Edge ودوس أيقونة التثبيت في شريط العنوان، أو احفظها في المفضلة.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-xs text-white/65">
+            <span>يفتح بملء الشاشة وبأيقونة ISI</span>
+            <span class="text-[#ffb36b] font-bold">أكاديمية إقرأ</span>
+          </div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ============================================================
+       شريط التنقل السفلي العائم (6 · FLOATING BUTTON MENU)
+       ============================================================ -->
+  <div class="floating-dock-container">
+    <nav id="menu-6" class="glass-nav menu-6" aria-label="التنقل السريع">
+      <div class="fab-circle" id="menu-6-fab">
+        <svg viewBox="0 0 24 24">
+          <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+          <line x1="8" y1="7" x2="16" y2="7"></line>
+          <line x1="8" y1="11" x2="16" y2="11"></line>
+          <line x1="8" y1="15" x2="13" y2="15"></line>
+        </svg>
+      </div>
+
+      <button type="button" class="nav-item active" data-target="sec-entries">
+        <svg viewBox="0 0 24 24">
+          <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+          <line x1="8" y1="7" x2="16" y2="7"></line>
+          <line x1="8" y1="11" x2="16" y2="11"></line>
+          <line x1="8" y1="15" x2="13" y2="15"></line>
+        </svg>
+        <span>التقفيل</span>
+      </button>
+
+      <button type="button" class="nav-item" data-target="sec-summary">
+        <svg viewBox="0 0 24 24">
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          <path d="M21 21v-2a4 4 0 0 0-3-3.85"></path>
+        </svg>
+        <span>الشركاء</span>
+      </button>
+
+      <button type="button" class="nav-item" data-action="quick-save">
+        <svg viewBox="0 0 24 24">
+          <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+          <polyline points="17 21 17 13 7 13 7 21"></polyline>
+          <polyline points="7 3 7 8 15 8"></polyline>
+        </svg>
+        <span>حفظ</span>
+      </button>
+
+      <button type="button" class="nav-item" data-target="sec-archive">
+        <svg viewBox="0 0 24 24">
+          <path d="M5 8h14M5 8a2 2 0 1 1 0-4h14a2 2 0 1 1 0 4M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"></path>
+          <line x1="10" y1="12" x2="14" y2="12"></line>
+        </svg>
+        <span>الأرشيف</span>
+      </button>
+
+      <button type="button" class="nav-item" data-action="quick-print">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 9V2h12v7"></path>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+          <rect x="6" y="14" width="12" height="8"></rect>
+        </svg>
+        <span>طباعة</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ============================================================
+       نافذة تأكيد الحذف المخصصة
+       ============================================================ -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-md">
+    <div class="glass-card max-w-md w-full p-6 text-center border-[#f47923]">
+      <div class="w-14 h-14 mx-auto mb-3 rounded-full bg-[#f47923]/20 border border-[#f47923] flex items-center justify-center text-[#ffb36b]">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+        </svg>
+      </div>
+      <h3 class="text-xl font-black text-white mb-2">تأكيد حذف الشهر</h3>
+      <p id="confirm-modal-msg" class="text-sm text-white/85 mb-6 leading-relaxed">
+        هل أنت متأكد إنك عايز تمسح الشهر ده من الأرشيف؟
+      </p>
+      <div class="flex items-center justify-center gap-3">
+        <button type="button" id="btn-confirm-yes" class="glass-pill-primary px-6 py-2.5 text-sm cursor-pointer">
+          أيوه، احذف
+        </button>
+        <button type="button" id="btn-confirm-no" class="glass-pill px-6 py-2.5 text-sm font-bold cursor-pointer">
+          إلغاء
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار عائم (Toast) -->
+  <div id="toast-box" class="fixed top-5 left-1/2 -translate-x-1/2 z-[110] pointer-events-none opacity-0 transition-all duration-300">
+    <div id="toast-msg" class="glass-pill-primary px-6 py-2.5 text-sm shadow-2xl"></div>
+  </div>
+
+  <!-- ============================================================
+       نافذة معاينة وطباعة التقرير A4 بالطول (تعمل داخل المعاينة وخارجها 100%)
+       ============================================================ -->
+  <div id="print-preview-modal" class="fixed inset-0 z-[100] hidden flex-col">
+    <!-- شريط التحكم العلوي لمعاينة الطباعة (يختفي تلقائياً عند الطباعة) -->
+    <div id="preview-toolbar" class="w-full bg-[#380307] border-b border-[#f47923]/60 px-4 py-3 flex flex-wrap items-center justify-between gap-3 shadow-xl">
+      <div class="flex items-center gap-2.5">
+        <span class="w-3 h-3 rounded-full bg-[#f47923]"></span>
+        <span class="text-sm sm:text-base font-extrabold text-white">معاينة ورقة الطباعة (A4 بالطول — صفحة واحدة)</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button type="button" id="btn-exec-print" class="glass-pill-primary px-5 py-2 text-xs sm:text-sm flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2m-12 0h12v4H6v-4z" />
+          </svg>
+          <span>طباعة الآن / حفظ PDF</span>
+        </button>
+
+        <button type="button" id="btn-download-report" class="glass-pill px-4 py-2 text-xs sm:text-sm font-bold text-[#ffb36b] border-[#ffb36b]/55 flex items-center gap-1.5 cursor-pointer">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5 5-5M12 15V3" />
+          </svg>
+          <span>تنزيل التقرير كملف للطباعة</span>
+        </button>
+
+        <button type="button" id="btn-close-preview" class="glass-pill px-4 py-2 text-xs sm:text-sm font-bold text-white/90 hover:text-white cursor-pointer">
+          ✕ إغلاق
+        </button>
+      </div>
+    </div>
+
+    <!-- حاوية الورقة البيضاء A4 بالطول -->
+    <div id="print-preview-scroll" class="flex-1 overflow-y-auto p-3 sm:p-6 flex justify-center items-start">
+      <div id="print-sheet" class="a4-paper-frame" dir="rtl">
+
+        <!-- 1. ترويسة التقرير الرسمية -->
+        <div>
+          <div style="display:flex; align-items:center; justify-content:space-between; border-bottom:2.5px solid #4f060b; padding-bottom:8px; margin-bottom:10px;">
+            <!-- اليمين: اسم الأكاديمية -->
+            <div style="text-align:right;">
+              <div style="font-size:17px; font-weight:900; color:#4f060b; line-height:1.25;">أكاديمية إقرأ لتعلم اللغة الألمانية</div>
+              <div style="font-size:11px; font-weight:700; color:#f47923;">Iqraa Akademie für deutsche Sprache • SINCE 2015</div>
+            </div>
+
+            <!-- اليسار: شعار الأكاديمية الرسمي -->
+            <div style="display:flex; align-items:center; justify-content:flex-end;">
+              <svg viewBox="0 0 340 245" style="width:94px; height:68px;" aria-label="شعار أكاديمية إقرأ">
+                <g font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="900" font-size="112" text-anchor="middle">
+                  <text x="82" y="106" fill="#7a060d">I</text>
+                  <text x="258" y="106" fill="#7a060d">I</text>
+                  <text x="170" y="108" fill="#ffffff" stroke="#ffffff" stroke-width="11" stroke-linejoin="round" font-size="118">S</text>
+                  <text x="170" y="108" fill="#7a060d" font-size="118">S</text>
+                </g>
+                <circle cx="170" cy="123" r="4.2" fill="#f47923" />
+                <line x1="28" y1="131" x2="312" y2="131" stroke="#f47923" stroke-width="1.5" />
+                <text x="170" y="153" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="18.5" fill="#7a060d">Iqraa Akademie</text>
+                <text x="170" y="174" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="17.5" fill="#7a060d">für deutsche Sprache</text>
+                <text x="170" y="198" text-anchor="middle" font-family="'Cairo', sans-serif" font-weight="800" font-size="16.5" fill="#7a060d">أكاديمية إقرأ لتعلم اللغة الألمانية</text>
+                <text x="170" y="216" text-anchor="middle" font-family="'Cairo', Arial, sans-serif" font-weight="800" font-size="12" fill="#f47923" letter-spacing="4.5">SINCE 2015</text>
+              </svg>
+            </div>
+          </div>
+
+          <!-- شريط عنوان التقرير والتاريخ -->
+          <div style="display:flex; align-items:center; justify-content:space-between; background:#fdf4ee; border:1.5px solid #f47923; border-radius:8px; padding:6px 14px; margin-bottom:10px;">
+            <div id="print-title" style="font-size:16px; font-weight:900; color:#4f060b;">كشف تقفيل حساب شهر يناير 2026</div>
+            <div id="print-date" style="font-size:10.5px; font-weight:700; color:#6b0b12;">تاريخ الطباعة: —</div>
+          </div>
+
+          <!-- 2. كشف الحسابات كلها منظمة في شبكة رأسية متناسقة (2 أعمدة × صفوف) -->
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:9px; margin-bottom:9px;">
+
+            <!-- كشف 1: المحصّل -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head">
+                  <span>1) كشف المحصّل (الإيرادات)</span>
+                  <span style="font-size:9.5px; color:#ffb36b;">مبالغ محصّلة</span>
+                </div>
+                <div class="pr-row"><span>درج</span><strong id="pr-col-drawer" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>Insta</span><strong id="pr-col-insta" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>V.C</span><strong id="pr-col-vc" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>خوارج</span><strong id="pr-col-external" class="tabular-nums">0</strong></div>
+              </div>
+              <div class="pr-total-row">
+                <span>إجمالي المحصّل</span>
+                <span id="pr-total-collections" class="tabular-nums">0</span>
+              </div>
+            </div>
+
+            <!-- كشف 2: حساب د/ محمد -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head">
+                  <span>2) حساب د/ محمد</span>
+                  <span style="font-size:9.5px; color:#ffb36b;">من واقع البرنامج</span>
+                </div>
+                <div class="pr-row"><span>ترجمة</span><strong id="pr-moh-translation" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>فوري</span><strong id="pr-moh-instant" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>فوق الـ 2000</span><strong id="pr-moh-over2000" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>طبق أصل</span><strong id="pr-moh-certified" class="tabular-nums">0</strong></div>
+              </div>
+              <div class="pr-total-row">
+                <span>إجمالي حساب د/ محمد</span>
+                <span id="pr-total-mohamed" class="tabular-nums">0</span>
+              </div>
+            </div>
+
+            <!-- كشف 3: حساب د/ محمود -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head">
+                  <span>3) حساب د/ محمود</span>
+                  <span style="font-size:9.5px; color:#ffb36b;">من واقع البرنامج</span>
+                </div>
+                <div class="pr-row"><span>ترجمة</span><strong id="pr-mah-translation" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>ختم</span><strong id="pr-mah-stamp" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>فوري</span><strong id="pr-mah-instant" class="tabular-nums">0</strong></div>
+              </div>
+              <div class="pr-total-row">
+                <span>إجمالي حساب د/ محمود</span>
+                <span id="pr-total-mahmoud" class="tabular-nums">0</span>
+              </div>
+            </div>
+
+            <!-- كشف 4: الموظفين -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head">
+                  <span>4) كشف الموظفين</span>
+                  <span style="font-size:9.5px; color:#ffb36b;">رواتب ومستحقات</span>
+                </div>
+                <div class="pr-row"><span>إيمان</span><strong id="pr-stf-eman" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>يمنى</span><strong id="pr-stf-yomna" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>منة</span><strong id="pr-stf-menna" class="tabular-nums">0</strong></div>
+              </div>
+              <div class="pr-total-row">
+                <span>إجمالي الموظفين</span>
+                <span id="pr-total-staff" class="tabular-nums">0</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- كشف 5: المصاريف (بعرض الصفحة في عمودين لوضوح تام) -->
+          <div class="pr-card" style="margin-bottom:10px;">
+            <div class="pr-card-head">
+              <span>5) كشف المصاريف العمومية والتشغيلية</span>
+              <span style="font-size:9.5px; color:#ffb36b;">8 بنود</span>
+            </div>
+            <div style="display:grid; grid-template-columns: 1fr 1fr;">
+              <div style="border-left:1px solid #e6d7d8;">
+                <div class="pr-row"><span>عمولة V.C</span><strong id="pr-exp-vcFee" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>مسلم</span><strong id="pr-exp-muslim" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>نرمين</span><strong id="pr-exp-nermeen" class="tabular-nums">0</strong></div>
+                <div class="pr-row" style="border-bottom:none;"><span>د/ تامر</span><strong id="pr-exp-tamer" class="tabular-nums">0</strong></div>
+              </div>
+              <div>
+                <div class="pr-row"><span>دعاية</span><strong id="pr-exp-ads" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>كورسات</span><strong id="pr-exp-courses" class="tabular-nums">0</strong></div>
+                <div class="pr-row"><span>فوق 8</span><strong id="pr-exp-over8" class="tabular-nums">0</strong></div>
+                <div class="pr-row" style="border-bottom:none;"><span>أخرى</span><strong id="pr-exp-other" class="tabular-nums">0</strong></div>
+              </div>
+            </div>
+            <div class="pr-total-row">
+              <span>إجمالي المصاريف</span>
+              <span id="pr-total-expenses" class="tabular-nums">0</span>
+            </div>
+          </div>
+
+          <!-- 3. ملخص الحساب وتوزيع أرباح الشركاء -->
+          <div style="display:grid; grid-template-columns: 1fr 1.25fr; gap:9px; margin-bottom:10px;">
+            <!-- ملخص التقفيل النهائي -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head"><span>ملخص التقفيل والمكسب</span></div>
+                <div class="pr-row">
+                  <span>إجمالي المحصّل</span>
+                  <strong id="pr-sum-collections" class="tabular-nums">0</strong>
+                </div>
+                <div class="pr-row">
+                  <span>تركيبة الحساب</span>
+                  <strong id="pr-sum-composition" class="tabular-nums">0</strong>
+                </div>
+              </div>
+              <div class="pr-total-row" style="background:#4f060b !important; color:#ffffff !important; border-top:1.5px solid #f47923; font-size:13px;">
+                <span style="color:#ffb36b;">صافي المكسب</span>
+                <span id="pr-sum-profit" class="tabular-nums" style="color:#ffffff;">0</span>
+              </div>
+            </div>
+
+            <!-- جدول توزيع الأرباح على الشركاء -->
+            <div class="pr-card" style="display:flex; flex-direction:column; justify-content:space-between;">
+              <div>
+                <div class="pr-card-head">
+                  <span>توزيع الأرباح على الشركاء</span>
+                  <span style="font-size:9.5px; color:#ffb36b;">النسبة والمبلغ</span>
+                </div>
+                <div class="pr-row">
+                  <span>د/ محمد (<span id="pr-pct-mohamed" class="tabular-nums">33.33</span>%)</span>
+                  <strong id="pr-share-mohamed" class="tabular-nums" style="font-size:12px; color:#4f060b;">0</strong>
+                </div>
+                <div class="pr-row">
+                  <span>د/ محمود (<span id="pr-pct-mahmoud" class="tabular-nums">33.33</span>%)</span>
+                  <strong id="pr-share-mahmoud" class="tabular-nums" style="font-size:12px; color:#4f060b;">0</strong>
+                </div>
+                <div class="pr-row">
+                  <span>هيرا أحمد الجعبري (<span id="pr-pct-hera" class="tabular-nums">33.34</span>%)</span>
+                  <strong id="pr-share-hera" class="tabular-nums" style="font-size:12px; color:#4f060b;">0</strong>
+                </div>
+              </div>
+              <div class="pr-total-row" style="font-size:10.5px;">
+                <span>إجمالي نسب التوزيع</span>
+                <span id="pr-pct-total" class="tabular-nums">100%</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. تذييل الورقة: التوقيعات والختم الدائري الرسمي بالشعار في الأسفل -->
+        <div style="border-top:1.8px solid #4f060b; padding-top:10px; display:grid; grid-template-columns: 1fr 1fr 0.9fr; gap:12px; align-items:center;">
+
+          <!-- التوقيع الأول -->
+          <div style="text-align:center; padding:6px 8px; border:1px dashed #b99395; border-radius:8px; background:#fffafa;">
+            <div style="font-size:11px; font-weight:800; color:#4f060b; margin-bottom:26px;">توقيع المدير المالي / المراجع</div>
+            <div style="border-top:1.2px solid #4f060b; width:80%; margin:0 auto 3px;"></div>
+            <div style="font-size:9.5px; color:#666666;">الاسم والتوقيع</div>
+          </div>
+
+          <!-- التوقيع الثاني -->
+          <div style="text-align:center; padding:6px 8px; border:1px dashed #b99395; border-radius:8px; background:#fffafa;">
+            <div style="font-size:11px; font-weight:800; color:#4f060b; margin-bottom:26px;">اعتماد الإدارة</div>
+            <div style="border-top:1.2px solid #4f060b; width:80%; margin:0 auto 3px;"></div>
+            <div style="font-size:9.5px; color:#666666;">توقيع المدير المسؤول</div>
+          </div>
+
+          <!-- الختم الدائري الرسمي للأكاديمية بالشعار في الأسفل -->
+          <div style="display:flex; flex-direction:column; align-items:center; justify-content:center;">
+            <svg viewBox="0 0 190 190" style="width:108px; height:108px;" aria-label="ختم أكاديمية إقرأ الرسمي">
+              <defs>
+                <path id="printTopArc" d="M 24,95 A 71,71 0 1,1 166,95" />
+                <path id="printBottomArc" d="M 166,97 A 71,71 0 1,1 24,97" />
+              </defs>
+              <!-- إطار الختم الدائري المزدوج -->
+              <circle cx="95" cy="95" r="89" fill="none" stroke="#4f060b" stroke-width="3" />
+              <circle cx="95" cy="95" r="83" fill="none" stroke="#f47923" stroke-width="1.3" stroke-dasharray="3.5 2" />
+              <circle cx="95" cy="95" r="53" fill="none" stroke="#4f060b" stroke-width="1.6" />
+
+              <!-- نص الختم الدائري -->
+              <text font-family="Cairo, sans-serif" font-size="11.2" font-weight="800" fill="#4f060b">
+                <textPath href="#printTopArc" startOffset="50%" text-anchor="middle">أكاديمية إقرأ لتعلم اللغة الألمانية</textPath>
+              </text>
+              <text font-family="Arial, sans-serif" font-size="8.4" font-weight="800" fill="#f47923" letter-spacing="0.6">
+                <textPath href="#printBottomArc" startOffset="50%" text-anchor="middle">IQRAA AKADEMIE • SINCE 2015</textPath>
+              </text>
+
+              <!-- شعار الأكاديمية الرسمي داخل الختم -->
+              <g font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-weight="900" font-size="38" text-anchor="middle">
+                <text x="67" y="100" fill="#4f060b">I</text>
+                <text x="123" y="100" fill="#4f060b">I</text>
+                <text x="95" y="101" fill="#ffffff" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" font-size="40">S</text>
+                <text x="95" y="101" fill="#f47923" font-size="40">S</text>
+              </g>
+              <circle cx="95" cy="109" r="2" fill="#f47923" />
+              <line x1="60" y1="113" x2="130" y2="113" stroke="#f47923" stroke-width="1" />
+              <text x="95" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="7.5" fill="#4f060b" letter-spacing="1.5">SINCE 2015</text>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // ============================================================
+      // 1) إنشاء Manifest ديناميكي للشاشة الرئيسية بالشعار البرتقالي الزجاجي
+      // ============================================================
+      try {
+        const iconSvg = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><radialGradient id='bg' cx='32%' cy='24%' r='82%'><stop offset='0%' stop-color='%23850c15'/><stop offset='55%' stop-color='%234f060b'/><stop offset='100%' stop-color='%23260205'/></radialGradient><linearGradient id='org' x1='0%' y1='0%' x2='0%' y2='100%'><stop offset='0%' stop-color='%23ffb36b'/><stop offset='50%' stop-color='%23f47923'/><stop offset='100%' stop-color='%23d45a08'/></linearGradient></defs><circle cx='256' cy='256' r='246' fill='url(%23bg)' stroke='%23f47923' stroke-width='10'/><circle cx='256' cy='256' r='228' fill='none' stroke='%23ffffff' stroke-opacity='0.24' stroke-width='2'/><g transform='translate(26, 44)'><text x='230' y='215' text-anchor='middle' font-family='Georgia, Times New Roman, serif' font-weight='900' font-size='210' fill='url(%23org)' letter-spacing='-6'>ISI</text><circle cx='230' cy='248' r='8' fill='%23ffb36b'/><line x1='55' y1='262' x2='405' y2='262' stroke='%23f47923' stroke-width='3' opacity='0.85'/><text x='230' y='305' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='33' fill='%23ffb36b'>Iqraa Akademie</text><text x='230' y='342' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='31' fill='%23ffb36b'>für deutsche Sprache</text><text x='230' y='384' text-anchor='middle' font-family='Tahoma, Arial, sans-serif' font-weight='700' font-size='28' fill='%23ffffff'>أكاديمية إقرأ لتعلم اللغة الألمانية</text><text x='230' y='418' text-anchor='middle' font-family='Arial, sans-serif' font-weight='700' font-size='22' fill='%23e8be5d' letter-spacing='8'>SINCE 2015</text></g></svg>`;
+        const iconUrl = "data:image/svg+xml," + encodeURIComponent(iconSvg);
+        const manifestObj = {
+          name: "تقفيل الشهر — أكاديمية إقرأ",
+          short_name: "تقفيل الشهر",
+          description: "نظام حساب تقفيل الشهر وتوزيع الأرباح — أكاديمية إقرأ لتعلم اللغة الألمانية (ISI)",
+          start_url: "./",
+          display: "standalone",
+          background_color: "#4f060b",
+          theme_color: "#4f060b",
+          icons: [
+            { src: iconUrl, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
+            { src: iconUrl, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
+          ]
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: "application/manifest+json" });
+        const manifestLink = document.createElement("link");
+        manifestLink.rel = "manifest";
+        manifestLink.href = URL.createObjectURL(manifestBlob);
+        document.head.appendChild(manifestLink);
+      } catch (e) {}
+
+      // ============================================================
+      // 2) ثوابت وحالة التطبيق
+      // ============================================================
+      const STORAGE_ARCHIVE_KEY = "isi_iqraa_monthly_archive_v1";
+      const STORAGE_LAST_PCT_KEY = "isi_iqraa_last_partner_pct_v1";
+
+      const MONTHS = [
+        "يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
+        "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"
+      ];
+
+      let state = {
+        month: MONTHS[new Date().getMonth()],
+        year: new Date().getFullYear(),
+        collections: { drawer: 0, insta: 0, vc: 0, external: 0 },
+        mohamed: { translation: 0, instant: 0, over2000: 0, certified: 0 },
+        mahmoud: { translation: 0, stamp: 0, instant: 0 },
+        staff: { eman: 0, yomna: 0, menna: 0 },
+        expenses: { vcFee: 0, muslim: 0, nermeen: 0, tamer: 0, ads: 0, courses: 0, over8: 0, other: 0 },
+        partners: { mohamed: 33.33, mahmoud: 33.33, hera: 33.34 }
+      };
+
+      let pendingDeleteId = null;
+
+      // ============================================================
+      // 3) دوال الأرقام والتنسيق
+      // ============================================================
+      function normalizeDigits(str) {
+        if (str === null || str === undefined) return "";
+        const arabicNums = "٠١٢٣٤٥٦٧٨٩";
+        const persianNums = "۰۱۲۳۴۵۶۷۸۹";
+        return String(str)
+          .replace(/[٠-٩]/g, (d) => arabicNums.indexOf(d))
+          .replace(/[۰-۹]/g, (d) => persianNums.indexOf(d))
+          .replace(/٬/g, ",")
+          .replace(/٫/g, ".");
+      }
+
+      function parseAmount(raw) {
+        const cleaned = normalizeDigits(raw).replace(/[^0-9.-]/g, "");
+        const num = parseFloat(cleaned);
+        return Number.isFinite(num) ? num : 0;
+      }
+
+      function formatNumber(num) {
+        const val = Number.isFinite(num) ? num : 0;
+        const rounded = Math.round(val * 100) / 100;
+        return rounded.toLocaleString("en-US", {
+          minimumFractionDigits: 0,
+          maximumFractionDigits: 2
+        });
+      }
+
+      // ============================================================
+      // 4) تهيئة القوائم والنسب
+      // ============================================================
+      const monthSelect = document.getElementById("month-select");
+      const yearSelect = document.getElementById("year-select");
+
+      function initSelectors() {
+        const currentYear = new Date().getFullYear();
+        const startYear = Math.min(2024, currentYear - 2);
+        const endYear = Math.max(2032, currentYear + 5);
+        yearSelect.innerHTML = "";
+        for (let y = startYear; y <= endYear; y++) {
+          const opt = document.createElement("option");
+          opt.value = String(y);
+          opt.textContent = String(y);
+          yearSelect.appendChild(opt);
+        }
+        monthSelect.value = state.month;
+        yearSelect.value = String(state.year);
+      }
+
+      function loadLastPartnerPercentages() {
+        try {
+          const saved = localStorage.getItem(STORAGE_LAST_PCT_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (
+              typeof parsed.mohamed === "number" &&
+              typeof parsed.mahmoud === "number" &&
+              typeof parsed.hera === "number"
+            ) {
+              state.partners = {
+                mohamed: parsed.mohamed,
+                mahmoud: parsed.mahmoud,
+                hera: parsed.hera
+              };
+            }
+          }
+        } catch (e) {}
+      }
+
+      function saveLastPartnerPercentages() {
+        try {
+          localStorage.setItem(STORAGE_LAST_PCT_KEY, JSON.stringify(state.partners));
+        } catch (e) {}
+      }
+
+      // ============================================================
+      // 5) تحديث الحسابات اللحظية وتجهيز ورقة الطباعة بالطول (Portrait)
+      // ============================================================
+      function recalculateAndRender() {
+        const totalCollections =
+          state.collections.drawer +
+          state.collections.insta +
+          state.collections.vc +
+          state.collections.external;
+
+        const totalMohamed =
+          state.mohamed.translation +
+          state.mohamed.instant +
+          state.mohamed.over2000 +
+          state.mohamed.certified;
+
+        const totalMahmoud =
+          state.mahmoud.translation +
+          state.mahmoud.stamp +
+          state.mahmoud.instant;
+
+        const totalStaff =
+          state.staff.eman +
+          state.staff.yomna +
+          state.staff.menna;
+
+        const totalExpenses =
+          state.expenses.vcFee +
+          state.expenses.muslim +
+          state.expenses.nermeen +
+          state.expenses.tamer +
+          state.expenses.ads +
+          state.expenses.courses +
+          state.expenses.over8 +
+          state.expenses.other;
+
+        const composition = totalMohamed + totalMahmoud + totalStaff + totalExpenses;
+        const profit = totalCollections - composition;
+
+        const pctMohamed = Number(state.partners.mohamed) || 0;
+        const pctMahmoud = Number(state.partners.mahmoud) || 0;
+        const pctHera = Number(state.partners.hera) || 0;
+        const pctSum = Math.round((pctMohamed + pctMahmoud + pctHera) * 100) / 100;
+
+        const shareMohamed = profit * (pctMohamed / 100);
+        const shareMahmoud = profit * (pctMahmoud / 100);
+        const shareHera = profit * (pctHera / 100);
+
+        // تحديث الواجهة
+        document.getElementById("total-collections").textContent = formatNumber(totalCollections);
+        document.getElementById("total-mohamed").textContent = formatNumber(totalMohamed);
+        document.getElementById("total-mahmoud").textContent = formatNumber(totalMahmoud);
+        document.getElementById("total-staff").textContent = formatNumber(totalStaff);
+        document.getElementById("total-expenses").textContent = formatNumber(totalExpenses);
+
+        document.getElementById("summary-collections").textContent = formatNumber(totalCollections);
+        document.getElementById("summary-composition").textContent = formatNumber(composition);
+
+        const profitEl = document.getElementById("summary-profit");
+        profitEl.textContent = formatNumber(profit);
+        if (profit < 0) {
+          profitEl.classList.remove("text-[#e8be5d]");
+          profitEl.classList.add("text-[#ff8a8a]");
+        } else {
+          profitEl.classList.remove("text-[#ff8a8a]");
+          profitEl.classList.add("text-[#e8be5d]");
+        }
+
+        document.getElementById("share-mohamed").textContent = formatNumber(shareMohamed);
+        document.getElementById("share-mahmoud").textContent = formatNumber(shareMahmoud);
+        document.getElementById("share-hera").textContent = formatNumber(shareHera);
+
+        const warningBox = document.getElementById("pct-warning");
+        if (Math.abs(pctSum - 100) > 0.01) {
+          warningBox.classList.remove("hidden");
+          document.getElementById("pct-warning-text").textContent =
+            `تنبيه: مجموع نسب الشركاء حالياً ${formatNumber(pctSum)}% — لازم يكون 100% بالظبط.`;
+          document.getElementById("pct-sum-badge").textContent = `المجموع: ${formatNumber(pctSum)}%`;
+        } else {
+          warningBox.classList.add("hidden");
+        }
+
+        // تحديث بيانات ورقة الطباعة A4 بالطول
+        document.getElementById("print-title").textContent = `كشف تقفيل حساب شهر ${state.month} ${state.year}`;
+        document.getElementById("print-date").textContent =
+          `تاريخ التقرير: ${new Date().toLocaleDateString("ar-EG", { year: "numeric", month: "long", day: "numeric" })}`;
+
+        document.getElementById("pr-col-drawer").textContent = formatNumber(state.collections.drawer);
+        document.getElementById("pr-col-insta").textContent = formatNumber(state.collections.insta);
+        document.getElementById("pr-col-vc").textContent = formatNumber(state.collections.vc);
+        document.getElementById("pr-col-external").textContent = formatNumber(state.collections.external);
+        document.getElementById("pr-total-collections").textContent = formatNumber(totalCollections);
+
+        document.getElementById("pr-moh-translation").textContent = formatNumber(state.mohamed.translation);
+        document.getElementById("pr-moh-instant").textContent = formatNumber(state.mohamed.instant);
+        document.getElementById("pr-moh-over2000").textContent = formatNumber(state.mohamed.over2000);
+        document.getElementById("pr-moh-certified").textContent = formatNumber(state.mohamed.certified);
+        document.getElementById("pr-total-mohamed").textContent = formatNumber(totalMohamed);
+
+        document.getElementById("pr-mah-translation").textContent = formatNumber(state.mahmoud.translation);
+        document.getElementById("pr-mah-stamp").textContent = formatNumber(state.mahmoud.stamp);
+        document.getElementById("pr-mah-instant").textContent = formatNumber(state.mahmoud.instant);
+        document.getElementById("pr-total-mahmoud").textContent = formatNumber(totalMahmoud);
+
+        document.getElementById("pr-stf-eman").textContent = formatNumber(state.staff.eman);
+        document.getElementById("pr-stf-yomna").textContent = formatNumber(state.staff.yomna);
+        document.getElementById("pr-stf-menna").textContent = formatNumber(state.staff.menna);
+        document.getElementById("pr-total-staff").textContent = formatNumber(totalStaff);
+
+        document.getElementById("pr-exp-vcFee").textContent = formatNumber(state.expenses.vcFee);
+        document.getElementById("pr-exp-muslim").textContent = formatNumber(state.expenses.muslim);
+        document.getElementById("pr-exp-nermeen").textContent = formatNumber(state.expenses.nermeen);
+        document.getElementById("pr-exp-tamer").textContent = formatNumber(state.expenses.tamer);
+        document.getElementById("pr-exp-ads").textContent = formatNumber(state.expenses.ads);
+        document.getElementById("pr-exp-courses").textContent = formatNumber(state.expenses.courses);
+        document.getElementById("pr-exp-over8").textContent = formatNumber(state.expenses.over8);
+        document.getElementById("pr-exp-other").textContent = formatNumber(state.expenses.other);
+        document.getElementById("pr-total-expenses").textContent = formatNumber(totalExpenses);
+
+        document.getElementById("pr-sum-collections").textContent = formatNumber(totalCollections);
+        document.getElementById("pr-sum-composition").textContent = formatNumber(composition);
+        document.getElementById("pr-sum-profit").textContent = formatNumber(profit);
+
+        document.getElementById("pr-pct-mohamed").textContent = formatNumber(pctMohamed);
+        document.getElementById("pr-pct-mahmoud").textContent = formatNumber(pctMahmoud);
+        document.getElementById("pr-pct-hera").textContent = formatNumber(pctHera);
+        document.getElementById("pr-pct-total").textContent = `${formatNumber(pctSum)}%`;
+
+        document.getElementById("pr-share-mohamed").textContent = formatNumber(shareMohamed);
+        document.getElementById("pr-share-mahmoud").textContent = formatNumber(shareMahmoud);
+        document.getElementById("pr-share-hera").textContent = formatNumber(shareHera);
+
+        return {
+          totalCollections,
+          totalMohamed,
+          totalMahmoud,
+          totalStaff,
+          totalExpenses,
+          composition,
+          profit
+        };
+      }
+
+      // ============================================================
+      // 6) مزامنة الحقول وأحداث الإدخال
+      // ============================================================
+      function syncInputsFromState() {
+        monthSelect.value = state.month;
+        yearSelect.value = String(state.year);
+
+        document.querySelectorAll("input[data-group]").forEach((input) => {
+          const grp = input.getAttribute("data-group");
+          const key = input.getAttribute("data-key");
+          const val = state[grp] && typeof state[grp][key] === "number" ? state[grp][key] : 0;
+          input.value = val === 0 ? "" : formatNumber(val);
+        });
+
+        document.getElementById("pct-mohamed").value = state.partners.mohamed;
+        document.getElementById("pct-mahmoud").value = state.partners.mahmoud;
+        document.getElementById("pct-hera").value = state.partners.hera;
+
+        recalculateAndRender();
+      }
+
+      function bindFormEvents() {
+        monthSelect.addEventListener("change", () => {
+          state.month = monthSelect.value;
+          recalculateAndRender();
+        });
+
+        yearSelect.addEventListener("change", () => {
+          state.year = parseInt(yearSelect.value, 10) || new Date().getFullYear();
+          recalculateAndRender();
+        });
+
+        document.querySelectorAll("input[data-group]").forEach((input) => {
+          const grp = input.getAttribute("data-group");
+          const key = input.getAttribute("data-key");
+
+          input.addEventListener("input", () => {
+            state[grp][key] = parseAmount(input.value);
+            recalculateAndRender();
+          });
+
+          input.addEventListener("blur", () => {
+            const val = state[grp][key];
+            input.value = val === 0 ? "" : formatNumber(val);
+          });
+
+          input.addEventListener("focus", () => {
+            const val = state[grp][key];
+            input.value = val === 0 ? "" : String(val);
+            input.select();
+          });
+        });
+
+        document.querySelectorAll("input[data-partner]").forEach((input) => {
+          const partner = input.getAttribute("data-partner");
+          input.addEventListener("input", () => {
+            const raw = parseFloat(normalizeDigits(input.value));
+            state.partners[partner] = Number.isFinite(raw) ? raw : 0;
+            saveLastPartnerPercentages();
+            recalculateAndRender();
+          });
+        });
+
+        document.getElementById("btn-equal-partners").addEventListener("click", () => {
+          state.partners = { mohamed: 33.33, mahmoud: 33.33, hera: 33.34 };
+          saveLastPartnerPercentages();
+          syncInputsFromState();
+          showToast("تم توزيع النسب بالتساوي بين الشركاء الثلاثة");
+        });
+      }
+
+      // ============================================================
+      // 7) نظام الطباعة الشامل (يعمل داخل المعاينة وخارجها وعلى الموبايل واللابتوب)
+      // ============================================================
+      function buildStandalonePrintHTML() {
+        const sheetHTML = document.getElementById("print-sheet").outerHTML;
+        return `<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>كشف تقفيل حساب شهر ${state.month} ${state.year} — أكاديمية إقرأ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Playfair+Display:wght@800;900&display=swap" rel="stylesheet" />
+  <style>
+    @page { size: A4 portrait; margin: 8mm 10mm; }
+    * { box-sizing: border-box; font-family: 'Cairo', Arial, sans-serif; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffffff;
+      color: #1a1a1a;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .a4-paper-frame {
+      width: 100%;
+      max-width: 190mm;
+      min-height: 277mm;
+      margin: 0 auto;
+      padding: 4mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: #ffffff;
+    }
+    .pr-card {
+      border: 1.25px solid #4f060b;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .pr-card-head {
+      background-color: #4f060b !important;
+      color: #ffffff !important;
+      font-weight: 800;
+      font-size: 11.5px;
+      padding: 4.5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pr-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 4px 10px;
+      border-bottom: 0.75px solid #e6d7d8;
+      font-size: 11.5px;
+      color: #1a1a1a;
+    }
+    .pr-row:last-child { border-bottom: none; }
+    .pr-total-row {
+      background-color: #fdf4ee !important;
+      border-top: 1.35px solid #f47923;
+      font-weight: 900;
+      color: #4f060b !important;
+      padding: 5px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+    }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+  ${sheetHTML}
+  <script>
+    window.onload = function() {
+      setTimeout(function() {
+        window.focus();
+        window.print();
+      }, 450);
+    };
+  <\/script>
+</body>
+</html>`;
+      }
+
+      function executePrintAction() {
+        recalculateAndRender();
+
+        // 1) فتح معاينة ورقة A4 بالطول فوراً داخل التطبيق لكي تظهر الورقة دائماً للمستخدم
+        const previewModal = document.getElementById("print-preview-modal");
+        previewModal.classList.remove("hidden");
+        previewModal.classList.add("flex");
+
+        // 2) محاولة فتح نافذة طباعة مستقلة لتجاوز قيود iframe sandbox
+        try {
+          const printWin = window.open("", "_blank", "width=860,height=1120");
+          if (printWin && printWin.document) {
+            printWin.document.open();
+            printWin.document.write(buildStandalonePrintHTML());
+            printWin.document.close();
+            return;
+          }
+        } catch (e) {}
+
+        // 3) في حال حظر النوافذ المنبثقة (كما في iPhone Safari أو المعاينة المدمجة)، نشغّل طباعة الصفحة الحالية مباشرة
+        setTimeout(() => {
+          try {
+            window.focus();
+            window.print();
+          } catch (err) {
+            showToast("اضغط زر «تنزيل التقرير كملف للطباعة» أو استخدم Ctrl+P");
+          }
+        }, 250);
+      }
+
+      // أزرار نافذة معاينة الطباعة
+      document.getElementById("btn-close-preview").addEventListener("click", () => {
+        const previewModal = document.getElementById("print-preview-modal");
+        previewModal.classList.add("hidden");
+        previewModal.classList.remove("flex");
+      });
+
+      document.getElementById("btn-exec-print").addEventListener("click", () => {
+        recalculateAndRender();
+        try {
+          const printWin = window.open("", "_blank", "width=860,height=1120");
+          if (printWin && printWin.document) {
+            printWin.document.open();
+            printWin.document.write(buildStandalonePrintHTML());
+            printWin.document.close();
+            return;
+          }
+        } catch (e) {}
+
+        try {
+          window.focus();
+          window.print();
+        } catch (err) {
+          showToast("استخدم زر «تنزيل التقرير كملف للطباعة» لفتحه وطباعته");
+        }
+      });
+
+      document.getElementById("btn-download-report").addEventListener("click", () => {
+        recalculateAndRender();
+        try {
+          const htmlContent = buildStandalonePrintHTML();
+          const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = `تقفيل-شهر-${state.month}-${state.year}-اكاديمية-اقرأ.html`;
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(() => URL.revokeObjectURL(url), 1500);
+          showToast("تم تنزيل ملف التقرير — افتحه واضغط طباعة في أي متصفح");
+        } catch (e) {
+          showToast("تعذر التنزيل التلقائي، استخدم الطباعة المباشرة");
+        }
+      });
+
+      // ============================================================
+      // 8) الشريط السفلي العائم (6 · FLOATING BUTTON MENU)
+      // ============================================================
+      function initFloatingMenu() {
+        const nav = document.getElementById("menu-6");
+        const fab = document.getElementById("menu-6-fab");
+        const items = Array.from(nav.querySelectorAll(".nav-item"));
+
+        function positionFabToItem(item) {
+          if (!item || !fab || !nav) return;
+          const navRect = nav.getBoundingClientRect();
+          const itemRect = item.getBoundingClientRect();
+          const centerX = itemRect.left - navRect.left + itemRect.width / 2 - fab.offsetWidth / 2;
+          fab.style.transform = `translate3d(${Math.round(centerX)}px, 0px, 0px)`;
+          const iconSvg = item.querySelector("svg");
+          if (iconSvg) {
+            fab.innerHTML = iconSvg.outerHTML;
+          }
+        }
+
+        items.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            items.forEach((x) => x.classList.toggle("active", x === btn));
+            positionFabToItem(btn);
+
+            const targetId = btn.getAttribute("data-target");
+            const action = btn.getAttribute("data-action");
+
+            if (targetId) {
+              const targetEl = document.getElementById(targetId);
+              if (targetEl) {
+                targetEl.scrollIntoView({ behavior: "smooth", block: "start" });
+              }
+            } else if (action === "quick-save") {
+              saveCurrentMonthToArchive();
+            } else if (action === "quick-print") {
+              executePrintAction();
+            }
+          });
+        });
+
+        const activeBtn = nav.querySelector(".nav-item.active") || items[0];
+        requestAnimationFrame(() => positionFabToItem(activeBtn));
+        window.addEventListener("resize", () => {
+          const currentActive = nav.querySelector(".nav-item.active") || items[0];
+          positionFabToItem(currentActive);
+        });
+      }
+
+      // ============================================================
+      // 9) إدارة الأرشيف المحلي
+      // ============================================================
+      function getArchive() {
+        try {
+          const raw = localStorage.getItem(STORAGE_ARCHIVE_KEY);
+          const list = raw ? JSON.parse(raw) : [];
+          return Array.isArray(list) ? list : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function setArchive(list) {
+        try {
+          localStorage.setItem(STORAGE_ARCHIVE_KEY, JSON.stringify(list));
+        } catch (e) {
+          showToast("تعذر الحفظ في المتصفح");
+        }
+      }
+
+      function saveCurrentMonthToArchive() {
+        const totals = recalculateAndRender();
+        const id = `${state.year}-${state.month}`;
+        const archive = getArchive();
+
+        const record = {
+          id,
+          month: state.month,
+          year: state.year,
+          collections: { ...state.collections },
+          mohamed: { ...state.mohamed },
+          mahmoud: { ...state.mahmoud },
+          staff: { ...state.staff },
+          expenses: { ...state.expenses },
+          partners: { ...state.partners },
+          summary: {
+            collections: totals.totalCollections,
+            composition: totals.composition,
+            profit: totals.profit
+          },
+          savedAt: new Date().toLocaleDateString("ar-EG", {
+            year: "numeric",
+            month: "short",
+            day: "numeric"
+          })
+        };
+
+        const existingIndex = archive.findIndex((item) => item.id === id);
+        if (existingIndex >= 0) {
+          archive[existingIndex] = record;
+          showToast(`تم تحديث حساب شهر ${state.month} ${state.year} في الأرشيف`);
+        } else {
+          archive.unshift(record);
+          showToast(`تم حفظ شهر ${state.month} ${state.year} في الأرشيف`);
+        }
+
+        saveLastPartnerPercentages();
+        setArchive(archive);
+        renderArchiveList();
+      }
+
+      function renderArchiveList() {
+        const listEl = document.getElementById("archive-list");
+        const countEl = document.getElementById("archive-count");
+        const archive = getArchive();
+
+        countEl.textContent = `${archive.length} شهر`;
+
+        if (archive.length === 0) {
+          listEl.innerHTML = `
+            <div class="rounded-2xl bg-black/25 border border-dashed border-white/20 p-6 text-center text-sm text-white/65">
+              لسه مفيش شهور محفوظة في الأرشيف. اكتب بيانات الشهر ودوس «حفظ الشهر».
+            </div>
+          `;
+          return;
+        }
+
+        listEl.innerHTML = archive
+          .map((item) => {
+            const profitVal = item.summary ? item.summary.profit : 0;
+            const colVal = item.summary ? item.summary.collections : 0;
+            return `
+              <div class="rounded-2xl bg-black/35 border border-white/15 hover:border-[#f47923]/60 transition p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="text-base font-black text-white">${item.month} ${item.year}</span>
+                    <span class="text-[11px] text-white/55">(${item.savedAt || ""})</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-4 gap-y-1 mt-1 text-xs">
+                    <span class="text-white/75">المحصّل: <strong class="text-white tabular-nums">${formatNumber(colVal)}</strong></span>
+                    <span class="text-white/75">المكسب: <strong class="text-[#ffb36b] tabular-nums">${formatNumber(profitVal)}</strong></span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-2 self-end sm:self-center">
+                  <button type="button" data-action="load" data-id="${item.id}" class="glass-pill px-3.5 py-1.5 text-xs font-bold text-[#ffb36b] border-[#ffb36b]/50 cursor-pointer">
+                    فتح / تعديل
+                  </button>
+                  <button type="button" data-action="delete" data-id="${item.id}" class="glass-pill px-3.5 py-1.5 text-xs font-bold text-white/90 hover:text-white border-red-400/40 cursor-pointer">
+                    حذف
+                  </button>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+
+      document.getElementById("archive-list").addEventListener("click", (e) => {
+        const btn = e.target.closest("button[data-action]");
+        if (!btn) return;
+        const action = btn.getAttribute("data-action");
+        const id = btn.getAttribute("data-id");
+        const archive = getArchive();
+        const item = archive.find((x) => x.id === id);
+        if (!item) return;
+
+        if (action === "load") {
+          state = {
+            month: item.month,
+            year: item.year,
+            collections: { drawer: 0, insta: 0, vc: 0, external: 0, ...item.collections },
+            mohamed: { translation: 0, instant: 0, over2000: 0, certified: 0, ...item.mohamed },
+            mahmoud: { translation: 0, stamp: 0, instant: 0, ...item.mahmoud },
+            staff: { eman: 0, yomna: 0, menna: 0, ...item.staff },
+            expenses: { vcFee: 0, muslim: 0, nermeen: 0, tamer: 0, ads: 0, courses: 0, over8: 0, other: 0, ...item.expenses },
+            partners: { mohamed: 33.33, mahmoud: 33.33, hera: 33.34, ...item.partners }
+          };
+          syncInputsFromState();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          showToast(`تم فتح شهر ${item.month} ${item.year}`);
+        } else if (action === "delete") {
+          pendingDeleteId = id;
+          document.getElementById("confirm-modal-msg").textContent =
+            `هل أنت متأكد إنك عايز تحذف حساب شهر «${item.month} ${item.year}» نهائياً من الأرشيف؟`;
+          const modal = document.getElementById("confirm-modal");
+          modal.classList.remove("hidden");
+          modal.classList.add("flex");
+        }
+      });
+
+      document.getElementById("btn-confirm-no").addEventListener("click", closeConfirmModal);
+      document.getElementById("btn-confirm-yes").addEventListener("click", () => {
+        if (pendingDeleteId) {
+          const updated = getArchive().filter((x) => x.id !== pendingDeleteId);
+          setArchive(updated);
+          renderArchiveList();
+          showToast("تم حذف الشهر من الأرشيف");
+        }
+        closeConfirmModal();
+      });
+
+      function closeConfirmModal() {
+        pendingDeleteId = null;
+        const modal = document.getElementById("confirm-modal");
+        modal.classList.add("hidden");
+        modal.classList.remove("flex");
+      }
+
+      // ============================================================
+      // 10) أزرار التحكم العلوية
+      // ============================================================
+      document.getElementById("btn-save-month").addEventListener("click", saveCurrentMonthToArchive);
+
+      document.getElementById("btn-new-month").addEventListener("click", () => {
+        const preservedPartners = { ...state.partners };
+        state.collections = { drawer: 0, insta: 0, vc: 0, external: 0 };
+        state.mohamed = { translation: 0, instant: 0, over2000: 0, certified: 0 };
+        state.mahmoud = { translation: 0, stamp: 0, instant: 0 };
+        state.staff = { eman: 0, yomna: 0, menna: 0 };
+        state.expenses = { vcFee: 0, muslim: 0, nermeen: 0, tamer: 0, ads: 0, courses: 0, over8: 0, other: 0 };
+        state.partners = preservedPartners;
+
+        syncInputsFromState();
+        showToast("تم فتح شهر جديد فاضي مع الاحتفاظ بنسب الشركاء");
+      });
+
+      document.getElementById("btn-print").addEventListener("click", executePrintAction);
+
+      let toastTimer = null;
+      function showToast(message) {
+        const box = document.getElementById("toast-box");
+        const msg = document.getElementById("toast-msg");
+        msg.textContent = message;
+        box.classList.remove("opacity-0", "-translate-y-2");
+        box.classList.add("opacity-100", "translate-y-0");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          box.classList.remove("opacity-100", "translate-y-0");
+          box.classList.add("opacity-0", "-translate-y-2");
+        }, 2800);
+      }
+
+      // ============================================================
+      // 11) التشغيل عند تحميل الصفحة
+      // ============================================================
+      window.addEventListener("DOMContentLoaded", () => {
+        initSelectors();
+        loadLastPartnerPercentages();
+        bindFormEvents();
+        syncInputsFromState();
+        renderArchiveList();
+        initFloatingMenu();
+      });
+    })();
+  </script>
+</body>
+</html>
